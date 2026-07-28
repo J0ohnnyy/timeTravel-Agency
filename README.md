@@ -1,7 +1,7 @@
 ## Membres du Groupe
-- Mohamed Benhamid
-- Younes Belmadani
-- El Mehdi Kachour
+- Karim El Haourati
+- Younes El Hanif
+- Ingrid BIAZE
 
 # TimeTravel Agency - Webapp Interactive
 
